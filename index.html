@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sicheng Zuo · 左思程</title>
+<meta name="description" content="Sicheng Zuo, PhD student at Chengdu University of Technology. Research in statistical process monitoring, distributed inference and multiple testing.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='7' fill='%231b4797'/%3E%3Ctext x='4' y='28' fill='white' font-family='serif' font-size='24'%3ESZ%3C/text%3E%3C/svg%3E">
+<style>
+:root{--ink:#142746;--blue:#1b55b4;--text:#40506a;--rule:#dbe2ec;--paper:#fff;--serif:Georgia,'Times New Roman','Songti SC','Noto Serif CJK SC',SimSun,serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+html[lang=en] .zh,html[lang=zh-CN] .en{display:none}
+[hidden]{display:none}
+body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.66 -apple-system,BlinkMacSystemFont,'Segoe UI',Arial,'PingFang SC','Microsoft YaHei',sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{width:min(1080px,86%);margin:auto}
+a{color:inherit;text-decoration:none}
+button{font:inherit;background:none;color:inherit;border:0;cursor:pointer;padding:0}
+a,button,summary{touch-action:manipulation}
+a:hover,button:hover,summary:hover{color:var(--blue)}
+a:focus-visible,summary:focus-visible,button:focus-visible{outline:2px solid var(--blue);outline-offset:5px}
+header,nav,footer,.brand,.lang,.place,.role,.identity{display:flex;align-items:center}
+header,footer{justify-content:space-between}
+header{height:86px;border-bottom:1px solid var(--rule)}
+.brand{font:italic 600 32px/1 var(--serif);letter-spacing:-2.6px}
+.brand i{height:6px;width:6px;background:var(--blue);border-radius:50%;margin:15px 0 0 4px}
+nav{gap:36px;font-size:15px;font-weight:500}
+nav a{position:relative;padding:8px 0}
+nav a[aria-current] {color:var(--blue)}
+nav a[aria-current]:after{content:'';position:absolute;bottom:1px;left:0;right:0;height:1.5px;background:var(--blue)}
+.lang{gap:8px;border-left:1px solid var(--rule);padding-left:27px;line-height:1.35;font-size:14px}
+svg{display:block}
+.hero{scroll-margin-top:90px;display:grid;grid-template-columns:55% 45%;align-items:center;padding:65px 0 64px}
+h1,h2,h3,p{margin:0;font-weight:400}
+h1,h2,h3,summary{font-family:var(--serif)}
+.identity{gap:23px;flex-wrap:wrap;align-items:baseline}
+h1{font-size:clamp(50px,5.4vw,76px);letter-spacing:-.046em;line-height:1.14}
+.alias{font:400 clamp(20px,1.85vw,27px)/1.25 var(--serif);letter-spacing:.08em;color:#64728b}
+.role{font-size:18px;margin:20px 0 2px;gap:12px;color:var(--blue);font-weight:500}
+.affiliation{font-size:18px;line-height:1.55;color:var(--ink)}
+.affiliation svg{display:inline-block;vertical-align:baseline;margin-left:3px;color:var(--blue)}
+.bio{max-width:525px;margin-top:21px;color:var(--text);font-size:17px;line-height:1.76;text-wrap:pretty}
+.place{gap:7px;margin-top:23px;font-size:14px;color:#586a84}
+.place svg{color:var(--blue)}
+.visual{width:100%;align-self:center;pointer-events:none}
+#surface{width:105%;margin-left:-2%;height:auto;overflow:visible}
+.block{border-top:1px solid var(--rule);padding:37px 0 46px}
+h2{font-size:34px;line-height:1.2;letter-spacing:-.026em;margin-bottom:28px}
+.interests{display:grid;grid-template-columns:repeat(3,1fr)}
+article{padding:0 32px;border-left:1px solid var(--rule)}
+article:first-child{border:0;padding-left:0}
+article:last-child{padding-right:0}
+article>svg{color:var(--blue);width:65px;height:40px;margin-bottom:15px}
+h3{font-size:23px;line-height:1.28;letter-spacing:-.02em;margin-bottom:10px}
+article p,details p{font-size:15.5px;color:var(--text);line-height:1.7;text-wrap:pretty}
+#projects h2{margin-bottom:15px}
+details{border-bottom:1px solid var(--rule)}
+summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:18px;line-height:1.4;font-size:22px;padding:20px 0}
+summary::-webkit-details-marker{display:none}
+summary::after{content:'';margin-left:auto;width:16px;height:16px;flex-shrink:0;background:linear-gradient(var(--blue),var(--blue)) center/100% 1.5px no-repeat,linear-gradient(var(--blue),var(--blue)) center/1.5px 100% no-repeat}
+details[open] summary:after{background-size:100% 1.5px,0 0}
+details[open] summary{color:var(--blue)}
+details p{max-width:770px;padding:0 0 24px;font-size:16px}
+footer{padding:0 0 36px;font-size:14px;color:#61718a}
+footer a{display:flex;gap:7px;align-items:center;color:var(--blue)}
+html[lang=zh-CN] :is(h1,h2,h3,summary){letter-spacing:.04em;font-weight:600}
+html[lang=zh-CN] .alias{letter-spacing:-.02em;font-size:28px}
+html[lang=zh-CN] .bio{line-height:1.95}
+html[lang=zh-CN] h2{font-size:29px}
+html[lang=zh-CN] :is(h3,summary){font-size:21px}
+@media(max-width:1050px){
+ .wrap{width:89%}.hero{padding:50px 0}.bio{font-size:16px;max-width:96%}
+ .identity{gap:16px}article{padding:0 20px}h3{font-size:21px}
+}
+@media(max-width:800px){
+ header{height:70px}nav{gap:24px}.hero{grid-template-columns:1fr;padding:44px 0 28px}.bio{max-width:610px}
+ .visual{width:min(86%,405px);margin:20px auto 0}.interests{display:block}article,article:first-child,article:last-child{border:0;padding:0 0 0 82px;position:relative}article+article{margin-top:29px}article>svg{position:absolute;top:4px;left:0;width:58px}
+ h1{font-size:clamp(43px,9vw,62px)}h2{font-size:30px}.block{padding:30px 0 36px}
+ .alias{font-size:21px}summary{font-size:20px}
+}
+@media(max-width:540px){
+ .wrap{width:88%}nav{gap:16px;font-size:13px}.lang{padding-left:14px;font-size:13px}.lang svg{display:none}.brand{font-size:26px}.brand i{width:5px;height:5px}
+ .hero{padding-top:36px}.identity{gap:12px}.alias{font-size:18px}
+ .role,.affiliation{font-size:16px}.role{margin-top:16px}.bio{margin-top:16px}.place{margin-top:17px}.visual{width:88%;margin-top:18px}
+ h3{margin-bottom:6px}article p{font-size:15px}article,article:first-child,article:last-child{padding-left:66px}article>svg{width:49px;top:0}
+ html[lang=zh-CN] .alias{font-size:22px}html[lang=zh-CN] :is(h3,summary){font-size:19px}
+}
+@media(max-width:370px){.wrap{width:91%}nav{gap:11px}.lang{padding-left:10px}h1{font-size:38px}.alias{font-size:16px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{header,footer a,summary:after{display:none}details::details-content{content-visibility:visible}details p{display:block}.wrap{width:100%}.hero{padding:18px 0}.block{padding:18px 0}article,details{break-inside:avoid}}
+</style>
+</head>
+<body id="top">
+<div class="wrap">
+<header>
+ <a class="brand" href="#top" aria-label="Sicheng Zuo">SZ<i></i></a>
+ <nav>
+  <a href="#about" aria-current="location"><span class="en">About</span><span class="zh">简介</span></a>
+  <a href="#research"><span class="en">Research</span><span class="zh">研究方向</span></a>
+  <a href="#projects"><span class="en">Projects</span><span class="zh">研究工作</span></a>
+  <button class="lang" type="button" id="switch" hidden>
+   <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="10" cy="10" r="8.6"/><ellipse cx="10" cy="10" rx="3.8" ry="8.6"/><path d="M1.4 10h17.2"/></svg>
+   <span class="en" lang="zh-CN">中文</span><span class="zh" lang="en">EN</span>
+  </button>
+ </nav>
+</header>
+<main>
+<!-- 个人信息。en 和 zh 分别对应英文和中文内容。 -->
+<section id="about" class="hero">
+ <div>
+  <div class="identity">
+   <h1><span class="en">Sicheng Zuo</span><span class="zh">左思程</span></h1>
+   <span class="alias"><span class="en" lang="zh-CN">左思程</span><span class="zh" lang="en">Sicheng Zuo</span></span>
+  </div>
+  <p class="role"><span class="en">PhD Student</span><span class="zh">博士研究生</span></p>
+  <p class="affiliation"><a href="https://www.cdut.edu.cn/"><span class="en">Chengdu University of Technology</span><span class="zh">成都理工大学数学科学学院</span><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 13 13 3M4 3h9v9"/></svg></a></p>
+  <p class="bio"><span class="en">I study how to detect changes in streaming data. My work focuses on small shifts that affect only a few variables, especially when observations are spread across multiple sites.</span><span class="zh">我主要研究数据流中的在线变点检测，尤其关注分布式环境下的稀疏变化。当数据分散在多个站点，且只有少数变量发生微小漂移时，如何尽早发现异常？</span></p>
+  <div class="place"><svg width="16" height="18" viewBox="0 0 18 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M16 8c0 4.6-7 10.6-7 10.6S2 12.6 2 8a7 7 0 1 1 14 0Z"/><circle cx="9" cy="8" r="2.45"/></svg><span class="en">Chengdu, China</span><span class="zh">中国 · 成都</span></div>
+ </div>
+ <div class="visual" aria-hidden="true"><svg id="surface" viewBox="0 0 500 330" fill="none"></svg></div>
+</section>
+<!-- 研究兴趣 -->
+<section id="research" class="block">
+ <h2><span class="en">Research interests</span><span class="zh">研究方向</span></h2>
+ <div class="interests">
+  <article>
+   <svg viewBox="0 0 68 40" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path d="M1 11h66M1 33h66" stroke-dasharray="3 3" opacity=".5" stroke-width="1.25"/><path d="M1 27 8 22 14 28 21 20 28 24 35 17 41 21 48 12 54 17 63 4"/><circle cx="63" cy="4" r="2.7" fill="currentColor"/></svg>
+   <h3><span class="en">Process monitoring</span><span class="zh">统计过程监控</span></h3>
+   <p><span class="en">Detecting sparse mean shifts in multivariate data while keeping false alarms infrequent.</span><span class="zh">在控制误报的前提下，尽早发现多元数据中的稀疏均值漂移。</span></p>
+  </article>
+  <article>
+   <svg viewBox="0 0 68 40" fill="white" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M7 7 34 20 61 7M7 33 34 20 61 33M34 4v32" fill="none" opacity=".7"/><circle cx="7" cy="7" r="3.7"/><circle cx="7" cy="33" r="3.7"/><circle cx="61" cy="7" r="3.7"/><circle cx="61" cy="33" r="3.7"/><circle cx="34" cy="4" r="3"/><circle cx="34" cy="36" r="3"/><circle cx="34" cy="20" r="5.3" fill="currentColor"/></svg>
+   <h3><span class="en">Distributed inference</span><span class="zh">分布式统计推断</span></h3>
+   <p><span class="en">Combining estimates across sites for online monitoring when communication is limited.</span><span class="zh">在通信资源受限时，整合各站点的估计结果，用于在线监控。</span></p>
+  </article>
+  <article>
+   <svg viewBox="0 0 68 40" fill="currentColor" aria-hidden="true"><path d="M2 36 65 6" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 3"/><circle cx="7" cy="35" r="2.5"/><circle cx="15" cy="32" r="2.5"/><circle cx="23" cy="29" r="2.5"/><circle cx="31" cy="23" r="2.5"/><g stroke="currentColor" fill="white" stroke-width="1.5"><circle cx="39" cy="15" r="2.45"/><circle cx="47" cy="12" r="2.45"/><circle cx="55" cy="6" r="2.45"/><circle cx="63" cy="3" r="2.4"/></g></svg>
+   <h3><span class="en">Multiple testing</span><span class="zh">多重假设检验</span></h3>
+   <p><span class="en">Controlling the false discovery rate when identifying which data streams have changed.</span><span class="zh">识别发生变化的数据流，并研究如何控制错误发现率（FDR）。</span></p>
+  </article>
+ </div>
+</section>
+<!-- 研究工作。新增条目时复制一个完整的 details 元素。 -->
+<section id="projects" class="block">
+ <h2><span class="en">Research projects</span><span class="zh">研究工作</span></h2>
+ <details>
+  <summary><span class="en">Online monitoring with distributed quasi-Newton updates</span><span class="zh">基于分布式拟牛顿更新的在线监控</span></summary>
+  <p><span class="en">How can several sites monitor a process together while keeping raw observations local? I study how to combine local quasi-Newton updates with an exponentially weighted moving average chart that emphasizes changes in a small subset of variables.</span><span class="zh">各站点保留原始观测数据时，如何共同监测一个过程？我研究如何将各站点的拟牛顿更新与指数加权移动平均控制图结合，并通过变量选择突出少数分量上的变化。</span></p>
+ </details>
+ <details>
+  <summary><span class="en">Using auxiliary data to detect sparse mean shifts</span><span class="zh">利用多源辅助信息检测稀疏均值漂移</span></summary>
+  <p><span class="en">When a process has little historical data, observations from related processes may help estimate the direction of a shift. I use spatial ranks to study when pooling information across sources helps detection and when differences between sources make it less effective.</span><span class="zh">当目标过程的历史样本较少时，相关过程的数据可能有助于估计均值漂移的方向。我利用空间秩研究多源信息在什么情况下能提高检测效率，以及源过程与目标过程的差异如何影响监控效果。</span></p>
+ </details>
+</section>
+</main>
+<footer><span>© <span class="en">Sicheng Zuo</span><span class="zh">左思程</span></span><a href="#top"><span class="en">Back to top</span><span class="zh">返回顶部</span> ↑</a></footer>
+</div>
+<script>
+const toggle = document.getElementById('switch');
+function setLanguage(zh){
+ document.documentElement.lang=zh?'zh-CN':'en';
+ document.title=zh?'左思程 · Sicheng Zuo':'Sicheng Zuo · 左思程';
+}
+toggle.hidden=false;
+try{setLanguage(localStorage.getItem('lang')==='zh-CN')}catch{}
+toggle.addEventListener('click',()=>{
+ setLanguage(document.documentElement.lang==='en');
+ try{localStorage.setItem('lang',document.documentElement.lang)}catch{}
+});
+const links = document.querySelectorAll('nav a');
+function highlight(){
+ const section = location.hash==='#top'||!location.hash?'#about':location.hash;
+ for(const link of links){
+  if(link.hash===section) link.setAttribute('aria-current','location');
+  else link.removeAttribute('aria-current');
+ }
+}
+window.addEventListener('hashchange',highlight);
+highlight();
+
+// 以两个二元正态密度的混合曲面为插图。按深度逐行绘制网格。
+function drawSurface(){
+ const n=48;
+ function project(i,j){
+  const x=2*i/n-1, y=2*j/n-1;
+  const z=Math.exp(-0.5*(((x-.22)/.31)**2+((y+.22)/.32)**2))
+        +.47*Math.exp(-0.5*(((x+.48)/.24)**2+((y-.25)/.29)**2));
+  return [(250+155*x-89*y).toFixed(2),(219+40*x+63*y-184*z).toFixed(2)].join(',');
+ }
+ let svg='';
+ const row=j=>Array.from({length:n+1},(_,i)=>project(i,j));
+ let back=row(0);
+ for(let j=1;j<=n;j++){
+  const front=row(j);
+  const outline='M'+back.join(' ')+'L'+front.slice().reverse().join(' ')+'Z';
+  const ribs=front.map((p,i)=>'M'+back[i]+'L'+p).join('');
+  svg+='<path d="'+outline+'" fill="white"/><path d="M'+back.join(' ')+ribs+'" stroke="#235bb0" stroke-width=".86" stroke-linejoin="round" stroke-linecap="round"/>';
+  back=front;
+ }
+ document.getElementById('surface').innerHTML=svg+'<path d="M'+back.join(' ')+'" stroke="#235bb0"/>';
+}
+drawSurface();
+</script>
+</body>
+</html>
